@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+   <link rel="stylesheet" href="./All.html">
+    <title>Book Depository </title>
+</head>
+<body>
+    <header>
+        <a href="" class="logo"> Book Depository</a>
+   
+
+    <nav class="navigation">
+     <a href="./index.html">Home</a>
+     <a href="./About.html">About</a>
+     <a href="./Shop.html"> Shop</a>
+     <a href="./contact.html">Contact us</a>
+   
+    </nav>
+    
+    <div>
+        <a href="javascript:void(0)" class="cart" onclick="openCart()">  
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>  
+        <span id="counter">0</span> 
+    </div>
+    
+    
+    <div id="cartSidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeCart()">&times;</a>
+        <h2 class="cartname">Cart</h2>
+        <div id="cartContent">
+            <img src="">
+            <p></p>
+            
+        </div>
+    </div>
+   
+ </header>
+ <div class="container">
+  
+    <div class="vertical-navbar">
+       
+            <h1>Filter by</h1>
+            <p>________________</p>
+           <p class="Category">Category</p>
+        
+       <a href="#" onclick="loadSection('defaultSection')">All</a>
+        <a href="#" onclick="loadSection('educational')">Educational</a>
+        <a href="#" onclick="loadSection('arts')">Arts & Crafts</a>
+        <a href="#" onclick="loadSection('biography')">Biography & Memoir</a>
+        <a href="#" onclick="loadSection('reading')">Learning to Read</a>
+        <a href="#" onclick="loadSection('dystopian')">Dystopian Fiction</a>
+        <a href="#" onclick="loadSection('comics')">Comics</a>
+        <a href="#" onclick="loadSection('storyBooks')">Story Books</a>
+        <a href="#" onclick="loadSection('science')">Science & Maths</a>
+        <a href="#" onclick="loadSection('history')">Young Readers History & Social</a>
+        <a href="#" onclick="loadSection('scienceSubjects')">Science</a>
+        <a href="#" onclick="loadSection('historical')">Historical Fiction</a>
+        <a href="#" onclick="loadSection('spiritual')">Spiritual</a>
+        <a href="#" onclick="loadSection('selfHelp')">Self Help</a>
+        <a href="#" onclick="loadSection('romCom')">Rom-Com</a>
+        <a href="#" onclick="loadSection('cooking')">Cooking</a>
+        <a href="#" onclick="loadSection('romance')">Romance</a>
+    </div>
+
+    <div class="content-left" id="mainContent">
+        <div id="educational" class="section" style="display: none;">
+            <section class="sec4" id="1">
+      
+                <div class="content">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu5.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Cerulean</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu6.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Five Ways to Fall Out of Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu7.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Magical Language of Others</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu9.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Graceling</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu12.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Descendant of the Crane</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu13.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Gwen & Art Are Not in Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu10.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Midnight Dance</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu14.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Troubled Girls of Dragomir Academy</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu15.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu16.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu17.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu18.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu19.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Cerulean</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu20.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Five Ways to Fall Out of Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu21.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Magical Language of Others</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu22.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Graceling</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu23.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Descendant of the Crane</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu24.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Gwen & Art Are Not in Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu25.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Midnight Dance</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu25.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Troubled Girls of Dragomir Academy</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu26.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu27.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu28.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu29.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                   
+                </div>
+                
+                
+                    </section>
+        </div>
+        <div id="arts" class="section" style="display: none;">
+            <section class="sec4" id="1">
+      
+                <div class="content">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img9.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img5.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img6.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img7.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    </div>
+                    </section>
+        </div>
+        <div id="biography" class="section" style="display: none;">
+            <section class="sec4" id="1">
+      
+                <div class="content">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/artsbooks/img8.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    </div>
+                    </section>
+        </div>
+        <div id="reading" class="section" style="display: none;">
+            <section class="sec4" id="1">
+      
+                <div class="content">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    </div>
+                    </section>
+        </div>
+       
+        <div id="defaultSection">
+            <section class="sec4" id="1">
+      
+                <div class="content">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img5.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img1 (1).jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img11.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img12.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img13.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Cerulean</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img14.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Five Ways to Fall Out of Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img15.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Magical Language of Others</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img16.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Graceling</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img21.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Descendant of the Crane</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img17.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Gwen & Art Are Not in Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img18.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Midnight Dance</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/img19.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Troubled Girls of Dragomir Academy</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu1.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"   onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu2.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu3.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu4.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu5.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Cerulean</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu6.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Five Ways to Fall Out of Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu7.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Magical Language of Others</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu9.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Graceling</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu12.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Descendant of the Crane</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu13.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Gwen & Art Are Not in Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu10.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Midnight Dance</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu14.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Troubled Girls of Dragomir Academy</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu15.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu16.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu17.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu18.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu19.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Cerulean</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu20.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Five Ways to Fall Out of Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu21.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Magical Language of Others</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu22.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Graceling</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu23.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Descendant of the Crane</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu24.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Gwen & Art Are Not in Love</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu25.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Midnight Dance</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2" onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu25.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Troubled Girls of Dragomir Academy</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu26.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p class="details">the shadow cadets of pennyroyal academy</p>
+                            <p>________</p>
+                            <p class="price">150,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu27.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>The Ship of Stolen Words</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu28.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p>Goodnight Tokyo</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="./images/edu29.jpeg">
+                
+                        </div>
+                        <div class="info">
+                            <p> Flamecaster</p>
+                            <p>________</p>
+                            <p>250,00EGP</p>
+                        </div>
+                        <button class="btn2"  onclick="addToCart('Ophie s  Ghosts', '200,00 EGP', './images/best1.jpeg')">Add to Cart</button>
+                    </div>
+                   
+                
+                </div>
+                
+                
+                    </section>
+        </div>
+    </div>
+</div>
+
+</div>
+ <footer>
+    <p class="follow">follow us</p>
+    <nav class="icons">
+        <a href=""> <i class="fa-brands fa-facebook"></i></a>
+        <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+        <a href=""><i class="fa-brands fa-tiktok"></i></a>
+        <a href=""> <i class="fa-brands fa-twitter"></i></a>
+    </nav>
+    <p class="email"> Email: Book Depository 2024 @gmail.com</p>
+    <p class="copyright"> 2024 &copy;By Book Depository All Right Reserved </p>
+    </footer>
+    <script src="./js.js"></script>
+</body>
+</html>
